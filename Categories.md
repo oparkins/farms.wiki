@@ -8,4 +8,5 @@ Companies - Name, Address, Logo, Support Phone, E-mail.
         * Binaries
         * Supporting Fix
 
+------------
 [Database Design](https://drive.google.com/file/d/1ita48hlgnYmtsjPlfSCM51jpF8fq7wWy/view?usp=sharing)
